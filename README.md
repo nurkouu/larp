@@ -11,7 +11,7 @@ Ce site présente la faisabilité d'un *concept d'expérience multimédia* prés
 
 ## Résumé du projet
 
-Deux joueurs collaborent pour devenir le match parfait de quelqu'un qu'ils ne connaissent pas dans une expérience à multiples médiums (Video interactive, vr, tactile, touchscreen). Un simulateur de rencontre dont le but est de trouver en 2 mins l'information qui va être le plus apprécié par son date. Un cherche et trouve dans un environnement 3D, des puzzles dérangeant et des minis-jeux ludiques se trouveront dans le chemin des joueurs, sont-ils capable de plaire à leurs date? À quel point sont-ils prêt a mettre de l'effort pour refléter la personnalité de leur date plutôt que de simplement être eux-mêmes? 
+Deux joueurs collaborent pour devenir le match parfait de quelqu'un qu'ils ne connaissent pas dans une expérience à multiples médiums (Video interactive, vr, tactile, touchscreen). Un simulateur de rencontre dont le but est de trouver en 2 mins l'information qui va être le plus apprécié par son date. Un cherche et trouve dans un environnement 3D et des minis-jeux ludiques se trouveront dans le chemin des joueurs, sont-ils capable de plaire à leurs date? À quel point sont-ils prêt a mettre de l'effort pour refléter la personnalité de leur date plutôt que de simplement être eux-mêmes? 
 
 
 ## Le parcours de l'interacteur
