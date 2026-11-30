@@ -1,4 +1,4 @@
-# L.a.r.p.
+# L.A.R.P
 
 Ce site présente la faisabilité d'un *concept d'expérience multimédia* présenté dans le cours *582-501MO Conception d'une expérience multimédia* au collège Montmorency enseigné par Thomas O Fredericks.
 
@@ -7,7 +7,7 @@ Ce site présente la faisabilité d'un *concept d'expérience multimédia* prés
 - Yasmine Onekeo : Technique
 - Jessica Théorêt : Esthétique
 - Nurlika Richard : Programmation
-- Sarah Muller François : Programmation
+- Sarah Muller François : Esthétique
 
 ## Résumé du projet
 
