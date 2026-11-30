@@ -1,46 +1,46 @@
 # L.A.R.P
 
-Ce site présente la faisabilité d'un *concept d'expérience multimédia* présenté dans le cours *582-501MO Conception d'une expérience multimédia* au collège Montmorency enseigné par Thomas O Fredericks.
+Ce site présente la faisabilité d’un *concept d’expérience multimédia* conçu dans le cadre du cours *582-501MO Conception d’une expérience multimédia*, donné par Thomas O Fredericks au Collège Montmorency.
 
 ## Équipe
 
-- Yasmine Onekeo : Technique
-- Jessica Théorêt : Esthétique
-- Nurlika Richard : Programmation
-- Sarah Muller François : Esthétique
+- Yasmine Onekeo — Technique
+- Jessica Théorêt — Esthétique
+- Nurlika Richard — Programmation
+- Sarah Muller François — Esthétique
 
 ## Résumé du projet
 
-Deux joueurs collaborent pour devenir le match parfait de quelqu'un qu'ils ne connaissent pas dans une expérience à multiples médiums (Video interactive, vr, tactile, touchscreen). Un simulateur de rencontre dont le but est de trouver en 2 mins l'information qui va être le plus apprécié par son date. Un cherche et trouve dans un environnement 3D et des minis-jeux ludiques se trouveront dans le chemin des joueurs, sont-ils capable de plaire à leurs date? À quel point sont-ils prêt a mettre de l'effort pour refléter la personnalité de leur date plutôt que de simplement être eux-mêmes? 
+Deux joueurs collaborent pour devenir le partenaire idéal d’un personnage non-joueur (PNJ) qu’ils ne connaissent pas. L’expérience combine la vidéo interactive, la réalité virtuelle (RV) et le jeu sur écran tactile.
 
+Dans ce simulateur de rencontre, les joueurs ont deux minutes pour trouver les indices qui les aideront à choisir les réponses qui plairont le plus au PNJ. Au programme, un jeu de cherche et trouve dans un environnement en 3D et des mini-jeux tactiles. Réussiront-ils à lui plaire ? Jusqu’où sont-ils prêts à adapter leurs réponses à ses goûts plutôt qu’à simplement être eux-mêmes ?
 
-## Le parcours de l'interacteur
+## Le parcours de l’interacteur
 
-Lorsqu’ils entrent dans la salle, les joueurs découvrent une installation interactive composée d’un écran principal, d’un espace de réalité virtuelle (VR) et d’un jeu tactile. Sur l’écran principal, ils aperçoivent le titre du jeu ainsi que le personnage de leur date virtuelle (NPC). Un bouton « Play » leur permet de démarrer l’expérience. Une fois le bouton appuyé, le personnage se présente et explique brièvement leur mission : devenir son match parfait en découvrant ses goûts, ses intérêts et sa personnalité en seulement deux minutes.
+En entrant dans la salle, les joueurs découvrent une installation interactive composée d’un écran principal, d’un espace de réalité virtuelle et d’une station de jeu tactile. Sur l’écran principal, ils voient le titre du jeu, le PNJ et un bouton « Jouer ». Quand ils appuient sur ce bouton, le PNJ se présente et leur explique leur mission. Ils ont deux minutes pour découvrir ses goûts, ses intérêts et sa personnalité afin de devenir son partenaire idéal.
 
-Après l’introduction, la date virtuelle commence à poser des questions aux joueurs. Plusieurs choix de réponses apparaissent à l’écran, mais les joueurs ne connaissent pas nécessairement les bonnes réponses.
-Pour trouver les informations nécessaires, ils doivent se déplacer entre deux stations interactives :
+Après l’introduction, le PNJ commence à leur poser des questions. Plusieurs réponses s’affichent à l’écran. Pour savoir lesquelles choisir, les joueurs cherchent des indices dans deux stations interactives.
 
-* La réalité virtuelle (VR) : un joueur enfile un casque VR et explore un environnement 3D dans lequel il doit chercher et trouver des objets qui révèlent des indices sur les préférences de la date.
-* Le jeu tactile : l’autre joueur interagit avec un mini-jeu sur un écran tactile afin de résoudre une énigme et découvrir d’autres informations.
+- **La station de réalité virtuelle** permet à un joueur d’explorer un environnement en 3D. Il enfile un casque et cherche des objets qui lui donnent des indices sur les préférences du PNJ.
+- **La station tactile** propose un mini-jeu. L’autre joueur résout une énigme à l’écran pour en apprendre davantage sur le PNJ.
 
-Les deux joueurs doivent communiquer leurs découvertes et utiliser les indices récoltés pour sélectionner les réponses qui correspondent le mieux à la personnalité de leur date. Après les deux minutes, l’expérience se termine et un pourcentage de compatibilité apparaît sur l’écran principal pour montrer leur résultat.
+Les deux joueurs se partagent leurs découvertes et choisissent les réponses qui correspondent le mieux aux goûts du PNJ. Au bout des deux minutes, un pourcentage de compatibilité s’affiche sur l’écran principal.
 
-## Les contrôles et les interactions
+## Les commandes et les interactions
 
-Les contrôles sont répartis entre les différentes parties de l’installation.
+- **Écran principal** — Les joueurs appuient sur « Jouer » pour lancer l’expérience. Ils lisent les questions et sélectionnent leurs réponses sur cet écran.
+- **Station de réalité virtuelle** — Le joueur utilise le casque pour regarder autour de lui et les manettes pour se déplacer et manipuler des objets.
+- **Station tactile** — L’autre joueur touche l’écran et fait glisser les éléments du mini-jeu pour résoudre l’énigme.
 
-* Écran principal : situé devant les joueurs à leur arrivée. Il permet de démarrer l’expérience avec le bouton « Play », de lire les questions et de sélectionner les réponses proposées.
-* Station VR : située dans un espace réservé à la réalité virtuelle. Le joueur utilise un casque VR et des manettes pour regarder autour de lui, explorer l’environnement et interagir avec les objets.
-* Station tactile : située à proximité de l’espace VR. Le joueur utilise directement ses doigts sur l’écran tactile pour manipuler les éléments du mini-jeu et résoudre l’énigme.
+Pour avancer ensemble, les joueurs doivent observer leur environnement, manipuler les objets et se parler.
 
-Les joueurs doivent donc alterner entre l’observation, la manipulation des différents contrôles et la communication pour réussir l’expérience ensemble.
+## Comment le projet s’adapte pour un à plusieurs interacteurs
 
-## Comment le projet s'adapte pour un à plusieurs interacteurs
+**En mode coopératif**, les deux joueurs se répartissent les stations. L’un explore l’environnement en réalité virtuelle pendant que l’autre résout une énigme sur l’écran tactile. Ils se communiquent les indices qu’ils trouvent et choisissent ensemble leurs réponses aux questions du PNJ.
 
-Le projet s'adapte pour un à plusieurs intéracteurs en demandant au joeurs de se partager les défis et communiquer leur découverte pour obtenir le meilleur résultat possible.
+**En mode solo**, le joueur alterne entre la réalité virtuelle et le jeu tactile pour recueillir les indices des deux stations. Il utilise ses découvertes pour répondre aux questions sur l’écran principal.
 
 ## Pourquoi ce projet est original ?
 
-Il est original puisque les joueurs doivent modifier leurs choix pour correspondre aux goûts d'une personne inconnue même si ça ne corresponds pas nécessairement à ses propres goûts.
+Pour plaire au PNJ, les joueurs doivent d’abord découvrir ce qu’il aime en fouillant un environnement en réalité virtuelle et en résolvant une énigme tactile. Les indices les aident à choisir les réponses qui lui plairaient le plus, même si elles ne correspondent pas à leurs propres goûts. C’est là que le jeu de rôle entre en jeu. Le temps d’une rencontre, les joueurs se mettent dans la peau du partenaire idéal du PNJ.
 
