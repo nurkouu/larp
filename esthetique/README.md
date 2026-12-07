@@ -3,9 +3,6 @@
 
 ...
 
-<img width="560" height="350" alt="menu" src="https://github.com/user-attachments/assets/ea3df54a-506a-4284-8ce9-de043381dd68" />
-
-<img width="560" height="350" alt="simulation date ver 2" src="https://github.com/user-attachments/assets/8bc4855a-b9d4-4782-87d0-ea2f4ba7e871" />
 
 <iframe width="560" height="315"
   src="https://www.youtube.com/embed/ABWCq8j8qys?si=prydXi1QfvX2tqLw"
