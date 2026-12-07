@@ -4,15 +4,23 @@
 
 | Équipement | Quantité | Rôle dans l’expérience |
 | --- | ---: | --- |
-| Projecteurs | 3 | Projeter le PNJ au fond, le mini-jeu à gauche et le retour vidéo de la réalité virtuelle à droite. |
+| Projecteurs Epson PowerLite 990U | 3 | Projeter le PNJ au fond, le mini-jeu à gauche et le retour vidéo de la réalité virtuelle à droite. |
 | Écran tactile, zone de réponse | 1 | Afficher les choix et recevoir les réponses ainsi que les commandes « Jouer » et « Rejouer ». |
 | Écran tactile, zone de jeu | 1 | Recevoir les appuis et les glissements du mini-jeu. Le mur de gauche reprend l’image du jeu et montre l’indice révélé. |
-| Casque RV et manettes compatibles | 1 ensemble | Explorer le décor 3D et saisir ou examiner les objets qui révèlent des indices. |
+| Casque de RV et manettes compatibles | 1 ensemble | Explorer le décor 3D et saisir ou examiner les objets qui révèlent des indices. |
 | Ordinateur | 1 | Exécuter le jeu principal, piloter les projections et les interfaces tactiles, gérer le chronomètre, enregistrer les réponses et calculer le score. |
-| Haut-parleurs | 2 | Diffuser la voix de le PNJ, la musique et les sons de début, d’avertissement et de fin. Le casque diffuse les sons propres à la RV. |
+| Interface audio USB | 1 si nécessaire | Envoyer la voix du PNJ, la musique et les effets sonores aux deux haut-parleurs. |
+| Haut-parleurs | 2 | Diffuser la voix du PNJ, la musique et les sons de début, d’avertissement et de fin. Le casque diffuse les sons propres à la RV. |
 | Routeur local et câbles | 1 ensemble | Relier le casque autonome et l’ordinateur au réseau local. Raccorder les trois projecteurs et les deux écrans à l’hôte. Prévoir les liaisons vidéo et tactiles nécessaires. |
 | Mobilier, alimentation et signalétique | 1 ensemble | Installer les projecteurs et les écrans, fixer les câbles, délimiter la zone de RV et placer la pancarte d’accueil. |
 
+
+### Choix des modèles et impact sur l’installation
+
+| Équipement | Modèle ou capacité proposée | Impact sur l’expérience |
+| --- | --- | --- |
+| Carte graphique | NVIDIA GeForce RTX 2070 du studio, elle dispose de **8 Go de mémoire vidéo**. | L’ordinateur affiche le PNJ, anime le mini-jeu et reçoit le retour vidéo du casque. Avec un casque autonome, le rendu de la scène en RV se fait dans le casque. La fluidité doit être vérifiée avec le projet Unity pendant une partie complète. |
+| Projecteurs | **3 Epson PowerLite 990U**, 3LCD, résolution native de 1 920 × 1 200 (16:10) et 3 800 lumens en mode normal. | Le format 16:10 sert de référence pour cadrer le PNJ, les questions et le mini-jeu. La luminosité et la lisibilité restent à vérifier sur chacun des trois murs avec l’éclairage du studio. |
 
 ## Logiciels
 
@@ -29,7 +37,7 @@
 | Étape | Déclenchement | Comportement technique |
 | --- | --- | --- |
 | Accueil | Mise en marche | Le mur du fond affiche le titre et le PNJ. Le bouton « Jouer » apparaît dans la zone de réponse. La musique d’ambiance commence. |
-| Introduction | Appui sur « Jouer » | Le bouton disparaît. La date virtuelle présente la mission sur le mur du fond. Les haut-parleurs diffusent sa voix. |
+| Introduction | Appui sur « Jouer » | Le bouton disparaît. Le PNJ présente la mission sur le mur du fond. Les haut-parleurs diffusent sa voix. |
 | Début de la manche | Fin de l’introduction | L’hôte démarre le compte à rebours de 120 secondes, projette la première question et le chronomètre au fond, affiche les choix dans la zone de réponse et active les deux stations. |
 | Recherche et réponses | Interaction avec un objet en RV, résolution de l’énigme ou choix d’une réponse | Le mini-jeu est projeté à gauche et le retour vidéo du casque à droite. Chaque station révèle ses indices au fil des interactions. Les joueurs se les communiquent oralement. L’hôte enregistre la réponse choisie et présente la question suivante. |
 | Avertissement | 10 secondes restantes | Le chronomètre devient rouge et un signal sonore avertit les joueurs. |
@@ -39,7 +47,7 @@
 
 ## Plans
 
-Vue de dessus de l’installation;
+Vue de dessus de l’installation.
 
 <img width="1009" height="515" alt="planInstalation" src="https://github.com/user-attachments/assets/5af33b33-6e95-43e4-a3d0-1001be84a172" />
 
@@ -56,14 +64,15 @@ Vue de dessus de l’installation;
 
 | Poste | Quantité | Coût direct prévu en cas de prêt ou de réemploi |
 | --- | ---: | ---: |
-| Projecteurs | 3 | 0 $ CA si disponibles dans le studio |
-| Ordinateur et deux écrans | 1 ensemble | 0 $ CA si disponibles |
-| Casque RV et manettes | 1 ensemble | 0 $ CA si disponibles |
+| Projecteurs Epson PowerLite 990U | 3 | 0 $ CA si disponibles dans le studio |
+| Ordinateur avec carte graphique et deux écrans | 1 ensemble | 0 $ CA si disponibles |
+| Casque de RV et manettes | 1 ensemble | 0 $ CA si disponibles |
 | Haut-parleurs, routeur, câbles, alimentation et mobilier | 1 ensemble | 0 $ CA si disponibles |
 | Pancarte et délimitation au sol | 1 ensemble | 25 $ CA  |
-| Adaptateurs ou câbles manquants | Au besoin | 50 $ CA  |
+| Interface audio USB, si nécessaire | 1 | 0 $ CA si prêtée |
+| Adaptateurs, répartiteur HDMI ou câbles manquants | Au besoin | 50 $ CA  |
 | Marge pour imprévus | 1 | 25 $ CA réservés |
 | --- | ---: | ---: |
 | **Total de l’enveloppe proposée** | | **100 $ CA** |
 
-Cette planification suppose que le collège prête le matériel principal.
+Cette planification suppose que le collège prête le matériel principal. Les projecteurs Epson sont ceux du studio. Le modèle exact de la carte graphique et la disponibilité de l’interface audio restent à confirmer. Si un appareil doit être acheté ou loué, ajouter son coût au budget.
