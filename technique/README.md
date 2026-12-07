@@ -4,9 +4,8 @@
 
 | Équipement | Quantité | Rôle dans l’expérience |
 | --- | ---: | --- |
-| Projecteurs Epson PowerLite 990U | 3 | Projeter le PNJ au fond, le mini-jeu à gauche et le retour vidéo de la réalité virtuelle à droite. |
+| Projecteurs Epson PowerLite 990U | 2 | Projeter le PNJ au fond, le mini-jeu à gauche et le retour vidéo de la réalité virtuelle à droite. |
 | Écran tactile, zone de réponse | 1 | Afficher les choix et recevoir les réponses ainsi que les commandes « Jouer » et « Rejouer ». |
-| Écran tactile, zone de jeu | 1 | Recevoir les appuis et les glissements du mini-jeu. Le mur de gauche reprend l’image du jeu et montre l’indice révélé. |
 | Casque de RV et manettes compatibles | 1 ensemble | Explorer le décor 3D et saisir ou examiner les objets qui révèlent des indices. |
 | Ordinateur | 1 | Exécuter le jeu principal, piloter les projections et les interfaces tactiles, gérer le chronomètre, enregistrer les réponses et calculer le score. |
 | Interface audio USB | 1 si nécessaire | Envoyer la voix du PNJ, la musique et les effets sonores aux deux haut-parleurs. |
@@ -28,6 +27,7 @@
 | --- | --- |
 | Figma | Maquetter l’accueil, les questions, le chronomètre, le mini-jeu et l’écran de résultat. |
 | Unity et C# | Créer le décor et les objets interactifs en 3D, développer le questionnaire et le mini-jeu tactile, gérer le déroulement de la partie et piloter les projections, les animations et les sons. |
+| Sketch Up | ksdnfleb. |
 | OpenXR et XR Interaction Toolkit | Gérer le suivi du casque et des manettes ainsi que les interactions avec les objets dans la scène de RV. |
 | Reaper | Monter et ajuster les enregistrements de voix et les effets sonores. |
 | Communication sur le réseau local | Synchroniser la manche entre l’hôte et le casque de RV et transmettre le retour vidéo du casque. |
@@ -39,7 +39,7 @@
 | Accueil | Mise en marche | Le mur du fond affiche le titre et le PNJ. Le bouton « Jouer » apparaît dans la zone de réponse. La musique d’ambiance commence. |
 | Introduction | Appui sur « Jouer » | Le bouton disparaît. Le PNJ présente la mission sur le mur du fond. Les haut-parleurs diffusent sa voix. |
 | Début de la manche | Fin de l’introduction | L’hôte démarre le compte à rebours de 120 secondes, projette la première question et le chronomètre au fond, affiche les choix dans la zone de réponse et active les deux stations. |
-| Recherche et réponses | Interaction avec un objet en RV, résolution de l’énigme ou choix d’une réponse | Le mini-jeu est projeté à gauche et le retour vidéo du casque à droite. Chaque station révèle ses indices au fil des interactions. Les joueurs se les communiquent oralement. L’hôte enregistre la réponse choisie et présente la question suivante. |
+| Recherche et réponses | Interaction avec un objet en RV ou choix d’une réponse | Le retour vidéo du casque eset projeté à droite. Chaque station révèle ses indices au fil des interactions. Les joueurs se les communiquent oralement. L’hôte enregistre la réponse choisie et présente la question suivante. |
 | Avertissement | 10 secondes restantes | Le chronomètre devient rouge et un signal sonore avertit les joueurs. |
 | Résultat | Chronomètre à zéro | L’hôte verrouille les réponses, met les stations en attente, puis projette le pourcentage de compatibilité et la réaction du PNJ sur le mur du fond. |
 | Nouvelle partie | Appui sur « Rejouer » | L’hôte efface les réponses, réinitialise les indices et le mini-jeu, puis ramène les stations à l’accueil. |
@@ -49,7 +49,7 @@
 
 Vue de dessus de l’installation.
 
-<img width="1009" height="515" alt="planInstalation" src="https://github.com/user-attachments/assets/5af33b33-6e95-43e4-a3d0-1001be84a172" />
+<img width="1756" height="895" alt="planInstalationOk" src="https://github.com/user-attachments/assets/653f0c06-d9f4-4177-bfb9-0aceb6092c4d" />
 
 
 | Emplacement | Aménagement |
@@ -64,7 +64,7 @@ Vue de dessus de l’installation.
 
 | Poste | Quantité | Coût direct prévu en cas de prêt ou de réemploi |
 | --- | ---: | ---: |
-| Projecteurs Epson PowerLite 990U | 3 | 0 $ CA si disponibles dans le studio |
+| Projecteurs Epson PowerLite 990U | 2 | 0 $ CA si disponibles dans le studio |
 | Ordinateur avec carte graphique et deux écrans | 1 ensemble | 0 $ CA si disponibles |
 | Casque de RV et manettes | 1 ensemble | 0 $ CA si disponibles |
 | Haut-parleurs, routeur, câbles, alimentation et mobilier | 1 ensemble | 0 $ CA si disponibles |
