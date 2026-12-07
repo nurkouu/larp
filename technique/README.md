@@ -49,8 +49,7 @@
 
 Vue de dessus de l’installation.
 
-<img width="1756" height="895" alt="planInstalationOk" src="https://github.com/user-attachments/assets/653f0c06-d9f4-4177-bfb9-0aceb6092c4d" />
-
+![Plan de l’installation](https://github.com/user-attachments/assets/653f0c06-d9f4-4177-bfb9-0aceb6092c4d)
 
 | Emplacement | Aménagement |
 | --- | --- |
