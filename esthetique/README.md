@@ -2,6 +2,8 @@
 
 
 ...
+<img width="560" height="350" alt="menu" src="menu.png" />
+<img width="560" height="350" alt="simulation" src="simulation date ver 2.png" />
 
 
 <iframe width="560" height="315"
