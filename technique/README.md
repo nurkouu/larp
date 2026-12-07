@@ -27,7 +27,7 @@
 | --- | --- |
 | Figma | Maquetter l’accueil, les questions, le chronomètre, le mini-jeu et l’écran de résultat. |
 | Unity et C# | Créer le décor et les objets interactifs en 3D, développer le questionnaire et le mini-jeu tactile, gérer le déroulement de la partie et piloter les projections, les animations et les sons. |
-| Sketch Up | ksdnfleb. |
+| Sketch Up | Modéliser le décor 3D de l’environnement de réalité virtuelle avant de l’intégrer dans Unity. |
 | OpenXR et XR Interaction Toolkit | Gérer le suivi du casque et des manettes ainsi que les interactions avec les objets dans la scène de RV. |
 | Reaper | Monter et ajuster les enregistrements de voix et les effets sonores. |
 | Communication sur le réseau local | Synchroniser la manche entre l’hôte et le casque de RV et transmettre le retour vidéo du casque. |
