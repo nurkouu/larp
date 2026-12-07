@@ -103,7 +103,7 @@ Annoter ou illustrer les réponses visuelles, sonores ou tactiles aux actions de
 
 ## Scène 3 — Résultat de compatibilité
 
-![Scénarimage à venir](https://placehold.co/600x400?text=Sc%C3%A9narimage)
+![](./simulation%20date%20ver%203.png)
 
 **Ce que l’interacteur voit**
 

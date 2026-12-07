@@ -1,17 +1,10 @@
 # Esthétique
 
 
-...
-<img width="560" height="350" alt="menu" src="menu.png" />
-<img width="560" height="350" alt="simulation" src="simulation date ver 2.png" />
+![menu](./menu.png)
+![simulation](./simulation%20date%20ver%202.png)
+![écran réponse](./ecran_reponse.png)
 
-
-<iframe width="560" height="315"
-  src="https://www.youtube.com/embed/ABWCq8j8qys?si=prydXi1QfvX2tqLw"
-  title="YouTube video"
-  frameborder="0"
-  allowfullscreen>
-</iframe>
 
 # Soundboard
 
@@ -30,10 +23,10 @@
 
 ### click:
 
-### bonne réponse:
+### bonne réponse (niveau de coeurs):
 
 
-### mauvaise réponse (niveau des coeurs):
+### mauvaise réponse (niveau de coeurs):
 
 
 ### perdu la partie (fin de jeux):
