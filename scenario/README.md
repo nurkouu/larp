@@ -23,7 +23,7 @@ Annoter ou illustrer les réponses visuelles, sonores ou tactiles aux actions de
 
 ## Scène 1 — Accueil et présentation du PNJ
 
-![Scénarimage à venir](https://placehold.co/600x400?text=Sc%C3%A9narimage)
+![Maquette](./maquette.png)
 
 **Ce que l’interacteur voit**
 
@@ -57,7 +57,7 @@ Annoter ou illustrer les réponses visuelles, sonores ou tactiles aux actions de
 
 ## Scène 2 — Recherche d’indices et questionnaire
 
-![Scénarimage à venir](https://placehold.co/600x400?text=Sc%C3%A9narimage)
+![Scénarimage à venir](./scene2.png)
 
 **Ce que l’interacteur voit**
 
