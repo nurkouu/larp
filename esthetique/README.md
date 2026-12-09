@@ -6,6 +6,11 @@
 ![simulation](./simulation%20date%20ver%202.png)
 ![écran réponse](./ecran_reponse.png)
 
+## versions de réaction
+
+![version Bonne réponse](./happyvid.gif)
+![version mauvaise réponse](./madvid.gif)
+
 # Soundboard
 
 ### musique menu:
