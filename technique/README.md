@@ -58,6 +58,8 @@ Vue de dessus de l’installation.
 | À gauche | La zone de jeu accueille l’écran tactile du mini-jeu. Le projecteur de gauche reprend l’image du jeu sur le mur latéral. |
 | À droite | La zone de RV est réservée au casque et à ses manettes. Le projecteur de droite affiche ce que voit la personne qui porte le casque. |
 
+<img width="1073" height="639" alt="Capture d’écran, le 2026-12-14 à 09 21 03" src="https://github.com/user-attachments/assets/55aa8a2e-240d-4bfa-bb80-e48fcb9e12c0" />
+
 
 ## Budget
 
