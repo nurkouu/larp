@@ -5,6 +5,13 @@
 ![menu](./menu.png)
 ![simulation](./simulation%20date%20ver%202.png)
 ![écran réponse](./ecran_reponse.png)
+![Vue d’ensemble de la chambre](./full_room_view.png)
+![Vue de dessus](./top_view_room.png)
+![Point de vue du joueur 1](./pov_1.png)
+![Point de vue du joueur 2](./pov_2.png)
+![Point de vue du joueur 3](./pov_3.png)
+![Détails de l’environnement 1](./close_object_view.png)
+![Détails de l’environnement 2](./close_object_view_2.png)
 
 ## versions de réaction
 
