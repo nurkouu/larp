@@ -2,9 +2,17 @@
 
 ## Rendus
 
-![menu](./menu.png)
-![simulation](./simulation%20date%20ver%202.png)
-![écran réponse](./ecran_reponse.png)
+![menu](./menu.gif)
+![simulation](./simulationdate.png)
+![écran réponse](./on%20laptop%20to%20answer.png)
+
+## versions de réaction
+
+![version Bonne réponse](./happyhappy.gif)
+![version mauvaise réponse](./madmad.gif)
+
+## rendus chambre 
+
 ![Vue d’ensemble de la chambre](./full_room_view.png)
 ![Vue de dessus](./top_view_room.png)
 ![Point de vue du joueur 1](./pov_1.png)
@@ -13,10 +21,6 @@
 ![Détails de l’environnement 1](./close_object_view.png)
 ![Détails de l’environnement 2](./close_object_view_2.png)
 
-## versions de réaction
-
-![version Bonne réponse](./happyvid.gif)
-![version mauvaise réponse](./madvid.gif)
 
 # Soundboard
 
